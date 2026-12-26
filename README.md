@@ -25,6 +25,8 @@ Inspector 绘制统一由 Inspector Groups 提供，包内配置通过其特性�
 4. 需要启用对象时自动播放，启用 `Open On Enable` 与 `Play On Enable`。
 
 Sample 包含播放器 Prefab、皮肤 PNG/PSD 和 `Examples/mov_bbb.mp4`。
+WebGL 不支持内嵌 `VideoClip`，必须使用 URL 来源。将 MP4 作为文件部署到服务器或复制到 `StreamingAssets`，改选 `Url` 并配置地址；也可以调用 `OpenVideoFromStreamingAssets`。使用示例 Prefab 时清除原 Clip 引用，避免打包警告及启用时尝试播放不支持的来源。真实浏览器还需验证媒体格式、用户手势和跨域访问。
+参考 [Unity VideoPlayer 来源说明](https://docs.unity3d.com/2021.3/Documentation/ScriptReference/Video.VideoPlayer-source.html)。
 主组件可从 `Add Component > Yvsim > 视频 > UGUI 视频播放器` 添加，但单独添加不会生成 UI；
 必须同时配置子对象中的 `VideoRenderer`、`VideoControl` 及其 UI 引用，推荐从示例 Prefab 修改。
 Inspector 条件字段与浏览本地文件按钮由 Inspector Groups 统一绘制。

@@ -1,5 +1,9 @@
 # Changelog
 
+## 未发布
+
+- 补充 WebGL 必须使用 URL、清除示例 Clip 引用及部署 StreamingAssets 的使用说明。
+
 ## 1.0.0
 
 首次发布。
