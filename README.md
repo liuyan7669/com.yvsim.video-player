@@ -5,15 +5,15 @@
 
 ## 安装与依赖
 
-当前源码版本为 **1.0.0**。Unity 最低版本为 **2021.3**。安装本地源码时：
+当前源码版本为 **1.0.1**。Unity 最低版本为 **2021.3**。安装本地源码时：
 
 1. 在 Package Manager 选择 **Add package from disk**，先选择本地 `com.yvsim.inspector-groups/package.json`。
 2. 再选择本包 `com.yvsim.video-player/package.json`。
 3. 等待 Unity 完成依赖解析和编译。也可将这两个完整包目录放入工程的 `Packages/`，作为 Embedded Packages。
 
-本包声明 Inspector Groups **1.0.0** 依赖。其他 Unity 依赖由 `package.json` 声明并由 UPM 解析。
+本包声明 Inspector Groups **1.0.1** 依赖。其他 Unity 依赖由 `package.json` 声明并由 UPM 解析。
 Inspector 绘制统一由 Inspector Groups 提供，包内配置通过其特性或扩展入口表达；不依赖其他 Yvsim 业务包。
-本包提供本地源码、Git 和 OpenUPM 安装方式；固定版本使用 `1.0.0`，具体步骤见下文。
+本包提供本地源码、Git 和 OpenUPM 安装方式；固定版本使用 `1.0.1`，具体步骤见下文。
 
 依赖 Unity uGUI 和 Video 模块。
 
@@ -99,7 +99,7 @@ StreamingAssets 入口接收相对路径。URL 或本地文件的可用格式、
 
 先通过 Package Manager 的 Add package from git URL 安装以下 Yvsim 依赖，再安装本包：
 
-- `https://github.com/liuyan7669/com.yvsim.inspector-groups.git#main`（1.0.0）
+- `https://github.com/liuyan7669/com.yvsim.inspector-groups.git#main`（1.0.1）
 
 在 Unity Package Manager 选择 Add package from git URL，输入：
 
@@ -107,7 +107,7 @@ StreamingAssets 入口接收相对路径。URL 或本地文件的可用格式、
 https://github.com/liuyan7669/com.yvsim.video-player.git#main
 ```
 
-此地址跟随 main 分支。需要固定 1.0.0 源码时，将 `#main` 改为 `#v1.0.0`；Unity 官方依赖仍按 package.json 解析。
+此地址跟随 main 分支。需要固定 1.0.1 源码时，将 `#main` 改为 `#v1.0.1`；Unity 官方依赖仍按 package.json 解析。
 
 ## 从 OpenUPM 安装
 
@@ -117,12 +117,12 @@ https://github.com/liuyan7669/com.yvsim.video-player.git#main
 - URL：`https://package.openupm.com`
 - Scope：`com.yvsim`
 
-然后在 Package Manager 中通过 Add package by name 输入 `com.yvsim.video-player`，版本填 `1.0.0`。也可从 My Registries 中选择本包。声明的 Yvsim 依赖由 OpenUPM 解析，Unity 官方依赖仍由 Unity 注册表提供。
+然后在 Package Manager 中通过 Add package by name 输入 `com.yvsim.video-player`，版本填 `1.0.1`。也可从 My Registries 中选择本包。声明的 Yvsim 依赖由 OpenUPM 解析，Unity 官方依赖仍由 Unity 注册表提供。
 
 如果已安装 OpenUPM CLI，可在工程根目录执行：
 
 ```sh
-openupm add com.yvsim.video-player@1.0.0
+openupm add com.yvsim.video-player@1.0.1
 ```
 
 [OpenUPM 包页面](https://openupm.com/packages/com.yvsim.video-player/)
